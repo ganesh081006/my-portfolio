@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Miller | Developer Portfolio</title>
+    <!-- Link to the stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- User Story: navbar with id="navbar", always at the top of the viewport -->
+    <nav id="navbar">
+        <!-- User Story: At least one link to navigate to different sections -->
+        <a class="nav-link" href="#welcome-section">About</a>
+        <a class="nav-link" href="#projects">Work</a>
+        <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+
+    <!-- User Story: welcome section with id="welcome-section" -->
+    <section id="welcome-section">
+        <!-- User Story: h1 element containing text -->
+        <h1>Hello, I am Alex Miller</h1>
+        <p>A Full-Stack Developer creating fast, reliable web applications.</p>
+        <div class="scrolldown">Scroll to see my work 👇</div>
+    </section>
+
+    <!-- User Story: projects section with id="projects" -->
+    <section id="projects">
+        <h2>My Recent Projects</h2>
+        
+        <div class="projects-grid">
+            
+            <!-- Project 1: User Story: element with class="project-tile" -->
+            <div class="project-tile">
+                <!-- User Story: At least one link to a project -->
+                <a href="https://codepen.io/your-username/pen/project-1" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <img 
+                        class="project-image" 
+                        src="https://placehold.co/400x300/6f42c1/ffffff?text=E-commerce+Platform" 
+                        alt="E-commerce Platform screenshot"
+                    >
+                    <p class="project-title">E-commerce Backend Service</p>
+                </a>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-tile">
+                <a href="https://codepen.io/your-username/pen/project-2" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <img 
+                        class="project-image" 
+                        src="https://placehold.co/400x300/17a2b8/ffffff?text=Data+Visualization+Dashboard" 
+                        alt="Data Visualization Dashboard screenshot"
+                    >
+                    <p class="project-title">Data Visualization Dashboard</p>
+                </a>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-tile">
+                <a href="https://codepen.io/your-username/pen/project-3" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <img 
+                        class="project-image" 
+                        src="https://placehold.co/400x300/28a745/ffffff?text=Real-time+Chat+App" 
+                        alt="Real-time Chat Application screenshot"
+                    >
+                    <p class="project-title">Real-time Chat Application</p>
+                </a>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-tile">
+                <a href="https://codepen.io/your-username/pen/project-4" target="_blank" rel="noopener noreferrer" class="project-link">
+                    <img 
+                        class="project-image" 
+                        src="https://placehold.co/400x300/ffc107/333333?text=Recipe+Finder+API" 
+                        alt="Recipe Finder API screenshot"
+                    >
+                    <p class="project-title">Recipe Finder (API Integration)</p>
+                </a>
+            </div>
+            
+        </div>
+        
+        <a 
+            id="more-projects" 
+            href="https://github.com/alexmillerdev" 
+            target="_blank" 
+            rel="noopener noreferrer"
+        >
+            View More on GitHub &gt;
+        </a>
+    </section>
+
+    <section id="contact">
+        <h2>Let's build something together...</h2>
+        <p>How do you take your coffee?</p>
+        
+        <div class="contact-links">
+            <!-- User Story: link with id="profile-link" to external profile in new tab -->
+            <a 
+                id="profile-link" 
+                href="https://github.com/alexmillerdev" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="contact-detail"
+            >
+                <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="mailto:alex@example.com" class="contact-detail">
+                <i class="fas fa-at"></i> Send an Email
+            </a>
+            <a href="tel:555-555-5555" class="contact-detail">
+                <i class="fas fa-mobile-alt"></i> Call Me
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>** This portfolio is a mock representation for demonstration purposes **</p>
+    </footer>
+    
+    <!-- Font Awesome for Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+</body>
+</html>
